@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home">Inicio</string>
+    <string name="live_tv">TV en vivo</string>
+    <string name="featured">Destacados</string>
+    <string name="movies">Películas</string>
+    <string name="series">Series</string>
+    <string name="explore">Explorar</string>
+    <string name="guide">Guía</string>
+    <string name="sources">Fuentes</string>
+    <string name="search">Buscar</string>
+    <string name="favorites">Favoritos</string>
+    <string name="all_channels">Todos</string>
+    <string name="online">Con conexión</string>
+    <string name="offline">Sin conexión</string>
+    <string name="loading">Cargando…</string>
+    <string name="sources_failed">No se pudo cargar: %1$s</string>
+    <string name="empty_title">Agregue sus propios canales</string>
+    <string name="empty_text">Agregue o active una lista en Fuentes para verla aquí.</string>
+    <string name="nothing_here">Aún no hay nada aquí</string>
+
+    <string name="preview_of">Vista previa: %1$s</string>
+    <string name="fullscreen_hint">OK para pantalla completa</string>
+    <string name="preview_error_hint">Elija otro canal o pulse OK para pantalla completa.</string>
+    <string name="tuning">Sintonizando…</string>
+    <string name="playing_now">En reproducción</string>
+    <string name="paused">En pausa</string>
+
+    <string name="live_badge">EN VIVO</string>
+    <string name="live_hint">OK para ver · Mantenga OK para Favoritos · Mantenga OK en un grupo para fijarlo</string>
+    <string name="collections">Colecciones</string>
+    <string name="categories">Categorías</string>
+    <string name="countries">Países</string>
+    <string name="not_supported">No compatible</string>
+    <string name="uncategorised">Otros canales</string>
+    <string name="uncategorised_items">Otros</string>
+    <string name="all">Todo</string>
+    <string name="pinned">Fijado en el menú</string>
+    <string name="no_favorites">Mantenga OK en un canal para guardarlo aquí.</string>
+
+    <string name="watch">Ver</string>
+    <string name="favorite_add">Agregar a Favoritos</string>
+    <string name="favorite_remove">Quitar de Favoritos</string>
+    <string name="continue_watching">Seguir viendo</string>
+    <string name="live_now">En vivo ahora</string>
+    <string name="channel_number">Canal %1$d</string>
+    <string name="minutes">%1$d min</string>
+    <string name="season">Temporada %1$d</string>
+    <string name="episode">Episodio %1$d</string>
+    <string name="episode_code">T%1$d E%2$d</string>
+    <plurals name="seasons">
+        <item quantity="one">%1$d temporada</item>
+        <item quantity="many">%1$d de temporadas</item>
+        <item quantity="other">%1$d temporadas</item>
+    </plurals>
+    <plurals name="episodes">
+        <item quantity="one">%1$d episodio</item>
+        <item quantity="many">%1$d de episodios</item>
+        <item quantity="other">%1$d episodios</item>
+    </plurals>
+    <plurals name="channels">
+        <item quantity="one">%1$,d canal</item>
+        <item quantity="many">%1$,d de canales</item>
+        <item quantity="other">%1$,d canales</item>
+    </plurals>
+    <plurals name="on_demand">
+        <item quantity="one">%1$,d a la carta</item>
+        <item quantity="many">%1$,d a la carta</item>
+        <item quantity="other">%1$,d a la carta</item>
+    </plurals>
+
+    <string name="search_hint">Buscar canales, películas y series</string>
+    <string name="no_results">Sin resultados</string>
+    <string name="no_results_text">Nada en sus fuentes coincide con «%1$s».</string>
+
+    <string name="next_title">Después: %1$s, %2$s</string>
+    <string name="no_guide_data">Sin información de programación</string>
+    <string name="guide_empty_title">Aún no hay guía</string>
+    <string name="guide_empty_text">Agregue una fuente con una guía XMLTV para ver la programación.</string>
+
+    <string name="channels_title">Canales</string>
+    <string name="player_live_hint">Izquierda: canales · Derecha: favorito · Arriba/abajo: cambiar</string>
+    <string name="player_favorite_hint">Abajo: favorito</string>
+    <string name="player_seek_hint">OK para pausar · Izquierda/derecha para saltar; mantenga para ir más rápido</string>
+    <string name="player_paused_hint">OK para reproducir · Izquierda/derecha para saltar; mantenga para ir más rápido</string>
+    <string name="no_such_channel">No existe ese canal</string>
+    <string name="channel_unavailable">Este canal ya no está disponible.</string>
+    <string name="error_network">No se pudo acceder a la transmisión.</string>
+    <string name="error_unsupported">Este dispositivo no puede reproducir la transmisión.</string>
+    <string name="press_ok_to_retry">Pulse OK para reintentar</string>
+
+    <string name="demo_source_name">Transmisiones de demostración</string>
+    <string name="demo_source_text">Incluida con la aplicación</string>
+    <string name="rights_notice">BrisaTV no proporciona canales. Agregue solo fuentes cuyo contenido tenga derecho a ver.</string>
+    <string name="source_name">Nombre (opcional)</string>
+    <string name="playlist_url">Dirección de la lista M3U</string>
+    <string name="epg_url">Dirección de la guía XMLTV (opcional)</string>
+    <string name="add_source">Agregar una fuente</string>
+    <string name="add">Agregar</string>
+    <string name="refresh">Actualizar todo</string>
+    <string name="remove_source">Quitar %1$s</string>
+    <string name="status_disabled">Desactivada</string>
+    <string name="status_failed">No se pudo cargar</string>
+    <string name="status_guide_failed">No se pudo cargar la guía</string>
+    <string name="status_saved_copy">Copia guardada: %1$s</string>
+    <string name="count_unsupported">%1$,d no compatibles</string>
+    <string name="hide_unavailable">Ocultar canales no disponibles</string>
+    <string name="hide_unavailable_text">%1$,d no se pueden reproducir porque su transmisión no es compatible.</string>
+    <string name="add_ok">Fuente agregada.</string>
+    <string name="add_invalid_playlist">La dirección de la lista no es válida.</string>
+    <string name="add_invalid_epg">La dirección de la guía no es válida.</string>
+    <string name="add_https_required">Solo funcionan direcciones https://.</string>
+    <string name="add_duplicate">Esa lista ya está agregada.</string>
+</resources>

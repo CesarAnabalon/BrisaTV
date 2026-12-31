@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BrisaTV · Descarga</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px;
+         background: #0f141d; color: #e2e8f0; font-family: system-ui, sans-serif; line-height: 1.6; }
+  main { width: 100%; max-width: 640px; background: #151e2b; border: 1px solid #293545;
+         border-radius: 20px; padding: 32px; }
+  h1 { margin: 0 0 8px; }
+  h2 { font-size: 18px; margin: 28px 0 8px; }
+  p, li { color: #a9b6c8; }
+  .download { display: inline-block; margin: 12px 0; padding: 14px 22px; border-radius: 10px;
+              background: #60a5fa; color: #0f141d; font-weight: 600; text-decoration: none; }
+  a:focus-visible { outline: 3px solid #e2e8f0; outline-offset: 4px; }
+  code { overflow-wrap: anywhere; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>BrisaTV</h1>
+  <p>Reproductor para Android TV que funciona con tus propias listas de canales.</p>
+  <a class="download" href="brisatv.apk" download>Descargar APK</a>
+  <p>Versión @VERSION@ de prueba · @SIZE@ MB · Android TV 7 o posterior</p>
+  <h2>Instalación</h2>
+  <ol>
+    <li>Descargue el APK en el televisor o cópielo con una memoria USB.</li>
+    <li>Ábralo y permita la instalación desde esa aplicación cuando Android lo solicite.</li>
+    <li>Al terminar, vuelva a desactivar ese permiso.</li>
+  </ol>
+  <h2>Contenido</h2>
+  <p>Incluye solo transmisiones públicas de prueba. Agregue únicamente listas cuyo contenido tenga
+     derecho a ver. Se aceptan direcciones HTTPS.</p>
+  <h2>Verificación SHA-256</h2>
+  <p><code>@SHA256@</code></p>
+</main>
+</body>
+</html>

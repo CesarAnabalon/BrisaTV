@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <path android:pathData="M0,0h320v180h-320z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endColor="#08131C"
+                android:endX="0"
+                android:endY="180"
+                android:startColor="#16405A"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear" />
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#1F7FD6C2"
+        android:pathData="M0,142c40,-18 80,-18 120,-4s90,16 130,0s55,-10 70,-4v46h-320z" />
+    <path
+        android:fillColor="#2608131C"
+        android:pathData="M0,158c50,-12 90,-6 140,2s120,8 180,-8v28h-320z" />
+    <group
+        android:scaleX="2.7"
+        android:scaleY="2.7"
+        android:translateX="14"
+        android:translateY="52">
+        <path
+            android:pathData="M3,9.5H13.5a3,3 0 1 0 -3,-3"
+            android:strokeWidth="2.4"
+            android:strokeColor="#7FD6C2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M3,13.5H18.5"
+            android:strokeWidth="2.4"
+            android:strokeColor="#FFB86B"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:pathData="M3,17.5H10.5a2.2,2.2 0 1 1 -2.2,2.2"
+            android:strokeWidth="2.4"
+            android:strokeColor="#7FD6C2"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+    <!-- "BrisaTV" lettering -->
+    <group android:translateX="-9">
+        <path
+            android:pathData="M100,64v46M100,64h13a11,11 0 0 1 0,22h-13M113,86a12,12 0 0 1 0,24h-13M139,81v29M139,93a12,12 0 0 1 12,-12M164,81v29M195,84c-6,-5 -17,-4 -17,4c0,9 18,6 18,14c0,9 -13,10 -19,4M233,81v29M233,95.5a13.5,14.5 0 1 0 -27,0a13.5,14.5 0 1 0 27,0"
+            android:strokeWidth="6.4"
+            android:strokeColor="#EAF2F5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+        <path
+            android:fillColor="#EAF2F5"
+            android:pathData="M159.8,68.5a4.2,4.2 0 1 0 8.4,0a4.2,4.2 0 1 0 -8.4,0z" />
+        <path
+            android:pathData="M246,64h25M258.5,64v46M282,64l13,46l13,-46"
+            android:strokeWidth="6.4"
+            android:strokeColor="#FFB86B"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>

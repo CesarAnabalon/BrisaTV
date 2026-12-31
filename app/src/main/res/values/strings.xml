@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">BrisaTV</string>
+
+    <string name="home">Home</string>
+    <string name="live_tv">Live TV</string>
+    <string name="featured">Featured</string>
+    <string name="movies">Movies</string>
+    <string name="series">Series</string>
+    <string name="explore">Explore</string>
+    <string name="guide">Guide</string>
+    <string name="sources">Sources</string>
+    <string name="search">Search</string>
+    <string name="favorites">Favourites</string>
+    <string name="all_channels">All channels</string>
+    <string name="online">Connected</string>
+    <string name="offline">No connection</string>
+    <string name="loading">Loading…</string>
+    <string name="sources_failed">Could not load: %1$s</string>
+    <string name="empty_title">Bring your own channels</string>
+    <string name="empty_text">Add or enable a playlist under Sources to see it here.</string>
+    <string name="nothing_here">Nothing here yet</string>
+
+    <string name="preview_of">Preview: %1$s</string>
+    <string name="fullscreen_hint">OK for full screen</string>
+    <string name="preview_error_hint">Choose another channel, or press OK for full screen.</string>
+    <string name="tuning">Tuning…</string>
+    <string name="playing_now">Playing</string>
+    <string name="paused">Paused</string>
+
+    <string name="live_badge">LIVE</string>
+    <string name="live_hint">OK to watch · Hold OK for Favourites · Hold OK on a group to pin it</string>
+    <string name="collections">Collections</string>
+    <string name="categories">Categories</string>
+    <string name="countries">Countries</string>
+    <string name="not_supported">Not supported</string>
+    <string name="uncategorised">Other channels</string>
+    <string name="uncategorised_items">Other</string>
+    <string name="all">All</string>
+    <string name="pinned">Pinned to the menu</string>
+    <string name="no_favorites">Hold OK on a channel to keep it here.</string>
+
+    <string name="watch">Watch</string>
+    <string name="favorite_add">Add to Favourites</string>
+    <string name="favorite_remove">Remove favourite</string>
+    <string name="continue_watching">Continue watching</string>
+    <string name="live_now">Live now</string>
+    <string name="channel_number">Channel %1$d</string>
+    <string name="minutes">%1$d min</string>
+    <string name="season">Season %1$d</string>
+    <string name="episode">Episode %1$d</string>
+    <string name="episode_code">S%1$d E%2$d</string>
+    <plurals name="seasons">
+        <item quantity="one">%1$d season</item>
+        <item quantity="other">%1$d seasons</item>
+    </plurals>
+    <plurals name="episodes">
+        <item quantity="one">%1$d episode</item>
+        <item quantity="other">%1$d episodes</item>
+    </plurals>
+    <plurals name="channels">
+        <item quantity="one">%1$,d channel</item>
+        <item quantity="other">%1$,d channels</item>
+    </plurals>
+    <plurals name="on_demand">
+        <item quantity="one">%1$,d on demand</item>
+        <item quantity="other">%1$,d on demand</item>
+    </plurals>
+
+    <string name="search_hint">Search channels, movies and series</string>
+    <string name="no_results">No matches</string>
+    <string name="no_results_text">Nothing in your sources matches “%1$s”.</string>
+
+    <string name="next_title">Next: %1$s, %2$s</string>
+    <string name="no_guide_data">No programme information</string>
+    <string name="guide_empty_title">No guide yet</string>
+    <string name="guide_empty_text">Add a source with an XMLTV guide address to see what is on.</string>
+
+    <string name="channels_title">Channels</string>
+    <string name="player_live_hint">Left for channels · Right for Favourites · Up/down to change</string>
+    <string name="player_favorite_hint">Down for Favourites</string>
+    <string name="player_seek_hint">OK to pause · Left/right to skip, hold to go faster</string>
+    <string name="player_paused_hint">OK to play · Left/right to skip, hold to go faster</string>
+    <string name="no_such_channel">No such channel</string>
+    <string name="channel_unavailable">This channel is no longer available.</string>
+    <string name="error_network">The stream could not be reached.</string>
+    <string name="error_unsupported">This device cannot play this stream.</string>
+    <string name="press_ok_to_retry">Press OK to try again</string>
+
+    <string name="demo_source_name">Demo streams</string>
+    <string name="demo_source_text">Included with the app</string>
+    <string name="rights_notice">BrisaTV does not provide channels. Only add sources whose content you have the right to watch.</string>
+    <string name="source_name">Name (optional)</string>
+    <string name="playlist_url">M3U playlist address</string>
+    <string name="epg_url">XMLTV guide address (optional)</string>
+    <string name="add_source">Add a source</string>
+    <string name="add">Add</string>
+    <string name="refresh">Refresh all</string>
+    <string name="remove_source">Remove %1$s</string>
+    <string name="status_disabled">Turned off</string>
+    <string name="status_failed">Could not load</string>
+    <string name="status_guide_failed">Guide could not load</string>
+    <string name="status_saved_copy">Saved copy: %1$s</string>
+    <string name="count_unsupported">%1$,d unsupported</string>
+    <string name="hide_unavailable">Hide unavailable channels</string>
+    <string name="hide_unavailable_text">%1$,d cannot be played because their streams are not supported.</string>
+    <string name="add_ok">Source added.</string>
+    <string name="add_invalid_playlist">The playlist address is not valid.</string>
+    <string name="add_invalid_epg">The guide address is not valid.</string>
+    <string name="add_https_required">Only https:// addresses work.</string>
+    <string name="add_duplicate">That playlist is already here.</string>
+</resources>
